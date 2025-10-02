@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    /* Global style */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #f4f6f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0073e6, #00bcd4);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    header img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 4px solid white;
+      margin-bottom: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffeb3b;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h1, h2 {
+      text-align: center;
+    }
+
+    /* Projects section */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+    .card h3 {
+      margin-bottom: 10px;
+      color: #0073e6;
+    }
+    a.button {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #0073e6;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    a.button:hover {
+      background: #005bb5;
+    }
+
+    /* Contact */
+    #contact p {
+      text-align: center;
+      font-size: 18px;
+    }
+    #contact a {
+      color: #0073e6;
+      text-decoration: none;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://via.placeholder.com/150" alt="Foto Profil">
+    <h1>Halo, Saya [Nama Kamu]</h1>
+    <p>Seorang [profesi/skill] yang suka membuat karya kreatif dan bermanfaat</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Saya [Nama Kamu], seorang [profesi/skill] dengan pengalaman di bidang [bidangmu]. 
+    Saya percaya bahwa setiap karya adalah kesempatan untuk belajar dan memberi dampak positif.</p>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Project 1</h3>
+        <p>Deskripsi singkat tentang project ini.</p>
+        <a href="#" class="button">Lihat</a>
+      </div>
+      <div class="card">
+        <h3>Project 2</h3>
+        <p>Deskripsi singkat tentang project ini.</p>
+        <a href="#" class="button">Lihat</a>
+      </div>
+      <div class="card">
+        <h3>Project 3</h3>
+        <p>Deskripsi singkat tentang project ini.</p>
+        <a href="#" class="button">Lihat</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:emailkamu@gmail.com">emailkamu@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/username" target="_blank">linkedin.com/in/username</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 [Nama Kamu]. All rights reserved.</p>
+  </footer>
+</body>
+</html>
